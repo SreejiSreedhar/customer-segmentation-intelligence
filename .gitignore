@@ -4,3 +4,10 @@ Mall_Customers.csv
 *.zip
 .ipynb_checkpoints/
 customer_segmentation_outputs/
+
+__pycache__/
+.pytest_cache/
+.venv/
+deployment_private/
+model_parameters.json
+.streamlit/secrets.toml

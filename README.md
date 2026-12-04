@@ -12,7 +12,7 @@ Exploratory retail customer analytics using Python, SQL and unsupervised learnin
 Data quality checks, SQLite queries, exploratory analysis, standardisation, algorithm comparison, segment profiling, exploratory statistical tests and hypothetical marketing strategies. Age and gender are excluded from the final clustering features.
 
 ## Reproduce
-Install dependencies from requirements.txt. Open the notebook in Google Colab, obtain the original Mall_Customers.csv through an authorised source and upload it to /content/. Run cells in order. The notebook exports aggregate reports and private model/customer files; do not publish the latter without appropriate review.
+Install dependencies from requirements-notebook.txt. Open the notebook in Google Colab, obtain the original Mall_Customers.csv through an authorised source and upload it to /content/. Run cells in order. The notebook exports aggregate reports and private model/customer files; do not publish the latter without appropriate review.
 
 ## Dataset Source and Acknowledgements
 
@@ -43,4 +43,11 @@ This project is an educational portfolio demonstration of customer segmentation 
 - Internal clustering validation and stability analysis do not establish generalisability to independent customer populations.
 
 ## Files
-The notebook contains the analysis; CSV and JSON files at the repository root contain aggregate analytical results. No live dashboard is included.
+The notebook contains the analysis; CSV and JSON files at the repository root contain aggregate analytical results. The separate synthetic demonstration application is included below.
+
+## Interactive synthetic demonstration
+The Streamlit app is an AI-assisted engineering extension. It trains a separate K-Means model on 600 independently generated fictional examples. The original research dataset and fitted parameters are not used by the app. The original aggregate reports remain subject to unresolved source permissions; their inclusion in the existing repository is not legal clearance.
+
+Run locally with Python 3.11 or 3.12: `pip install -r requirements.txt` then `streamlit run app.py`. For retraining and tests: `pip install -r requirements-dev.txt`, `python train_demo.py`, `python -m pytest -q`. The runtime uses JSON numerical parameters rather than pickle. All app metrics are synthetic training metrics, not original research results or independent validation.
+
+Deploy on Streamlit Community Cloud using `app.py` as the entry point. Use fictional inputs only.

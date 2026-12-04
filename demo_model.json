@@ -1,0 +1,60 @@
+{
+  "source": "Independent synthetic demonstration",
+  "model_version": "1.0.0",
+  "scaler_mean": [
+    72.56071928778537,
+    50.65563885140247
+  ],
+  "scaler_scale": [
+    38.02739567542548,
+    24.549414071439443
+  ],
+  "cluster_centers": [
+    [
+      1.1017411248811761,
+      1.0619888505517334
+    ],
+    [
+      -1.0558585196312607,
+      1.0356677308912232
+    ],
+    [
+      -1.07614006990748,
+      -1.0690606403773506
+    ],
+    [
+      -0.11383010621581324,
+      0.02611982506188636
+    ],
+    [
+      1.1104071002788556,
+      -1.0381093103608248
+    ]
+  ],
+  "segment_map": {
+    "0": "Higher income / Higher score",
+    "1": "Lower income / Higher score",
+    "2": "Lower income / Lower score",
+    "3": "Middle income / Moderate score",
+    "4": "Higher income / Lower score"
+  },
+  "feature_min": [
+    11.209069070306203,
+    1.0
+  ],
+  "feature_max": [
+    143.6096831143078,
+    100.0
+  ],
+  "counts": [
+    121,
+    117,
+    120,
+    122,
+    120
+  ],
+  "samples": 600,
+  "silhouette": 0.6334341286878934,
+  "davies_bouldin": 0.5016271198900633,
+  "calinski_harabasz": 1540.508599203612
+}
