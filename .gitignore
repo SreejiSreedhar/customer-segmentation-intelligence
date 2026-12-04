@@ -1,0 +1,6 @@
+Mall_Customers.csv
+*_private.csv
+*.joblib
+*.zip
+.ipynb_checkpoints/
+customer_segmentation_outputs/

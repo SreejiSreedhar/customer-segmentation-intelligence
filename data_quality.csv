@@ -1,0 +1,6 @@
+,Data_Type,Missing_Values,Unique_Values,Missing_Percentage
+Customer_ID,int64,0,200,0.0
+Gender,object,0,2,0.0
+Age,int64,0,51,0.0
+Annual_Income,int64,0,64,0.0
+Spending_Score,int64,0,84,0.0

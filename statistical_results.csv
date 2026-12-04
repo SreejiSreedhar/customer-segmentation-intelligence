@@ -1,0 +1,3 @@
+Test,Variable,Statistic,P_Value,Significant_At_0.05
+Kruskal-Wallis,Age,41.510027089777914,2.1075190243879856e-08,True
+Chi-Square,Gender,2.232060790078859,0.6931640962057115,False
