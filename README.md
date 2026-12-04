@@ -2,6 +2,12 @@
 
 Exploratory retail customer analytics using Python, SQL and unsupervised learning. This project extends an original K-Means implementation with algorithm comparison, statistical analysis and clustering stability evaluation.
 
+## Live Application
+
+[Launch Customer Segmentation Intelligence](https://customer-segmentation-ml-sreeji.streamlit.app/)
+
+The interactive application demonstrates genuine K-Means inference using an independently trained synthetic dataset. The original research notebook and its experimental results are documented separately.
+
 ## Results
 - 200 customers, five behavioural segments.
 - K-Means silhouette: 0.5547; hierarchical: 0.5538; Gaussian mixture: 0.5537 (five clusters, scaled income and spending score).
@@ -46,7 +52,7 @@ This project is an educational portfolio demonstration of customer segmentation 
 The notebook contains the analysis; CSV and JSON files at the repository root contain aggregate analytical results. The separate synthetic demonstration application is included below.
 
 ## Interactive synthetic demonstration
-The Streamlit app is an AI-assisted engineering extension. It trains a separate K-Means model on 600 independently generated fictional examples. The original research dataset and fitted parameters are not used by the app. The original aggregate reports remain subject to unresolved source permissions; their inclusion in the existing repository is not legal clearance.
+The Streamlit app  trains a separate K-Means model on 600 independently generated fictional examples. The original research dataset and fitted parameters are not used by the app. The original aggregate reports remain subject to unresolved source permissions; their inclusion in the existing repository is not legal clearance.
 
 Run locally with Python 3.11 or 3.12: `pip install -r requirements.txt` then `streamlit run app.py`. For retraining and tests: `pip install -r requirements-dev.txt`, `python train_demo.py`, `python -m pytest -q`. The runtime uses JSON numerical parameters rather than pickle. All app metrics are synthetic training metrics, not original research results or independent validation.
 
